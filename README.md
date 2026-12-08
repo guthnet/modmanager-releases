@@ -7,10 +7,6 @@ Supported Games:
 - **Euro Truck Simulator 2** & **American Truck Simulator**
 - **Ready or Not**
 
-For the truck sims it only edits the mod list in your profile. It backs the profile up before every write and can't touch your money, XP, savegames, keybinds or settings.
-
-> **Alpha.** This is an early test build. Expect rough edges, and notify the dev about anything that breaks.
-
 ## Install
 
 1. Open the [releases page](https://github.com/guthnet/modmanager-releases/releases) and download **GuthNet.ModManager-win-Setup.exe** from the newest release.
