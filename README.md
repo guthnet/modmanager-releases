@@ -65,16 +65,6 @@ Needs Windows 10 or 11 (64-bit), and the game installed through Steam. Nothing e
 
 Download **GuthNet.ModManager-win-Portable.zip**, unzip it anywhere and run **GuthNetModManager.exe**.
 
-## Updates
-
-The app checks for updates when it starts. When one is ready, click **Restart to update**. After an update, **What's New** shows what changed; every version's notes are under **Settings → Release notes**.
-
-Test builds (marked *Pre-release*) aren't offered as updates. To try a newer one, download its Setup.exe from the releases page and run it over the top; your settings and presets stay.
-
-## Coming from Hitch
-
-This app used to be called Hitch. Hitch won't update to it, so uninstall Hitch (**Settings → Apps → Installed apps → Hitch → Uninstall**) and install this instead. The first time it starts, it copies your Hitch presets and settings across. Hitch's own folder, `%APPDATA%\Hitch`, is left alone; delete it once you're happy. Share codes from Hitch still work.
-
 ## Your data
 
 Your presets and settings are kept in `%APPDATA%\GuthNet\ModManager` and survive updates and uninstalling. Profile backups sit next to each `profile.sii`.
